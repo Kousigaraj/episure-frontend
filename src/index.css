@@ -1,0 +1,82 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #f8fbff 0%, #f0fbff 40%, #f7f6ff 100%);
+  font-family: 'Inter', system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+:root {
+  --card-bg: rgba(255, 255, 255, 0.8);
+  --muted: #6b7280;
+  --accent-600: #2563eb;
+  --accent-500: #3b82f6;
+}
+
+/* glass effect */
+.glass-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+/* button styles */
+.btn-primary {
+  background: linear-gradient(to right, #2563eb, #06b6d4);
+  color: white;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  padding: 0.5rem 1.25rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.15s ease;
+}
+
+.btn-primary:hover {
+  background: linear-gradient(to right, #1d4ed8, #0891b2);
+  transform: translateY(-3px);
+}
+
+/* input styling */
+.input-file {
+  display: block;
+  width: 100%;
+  font-size: 0.875rem;
+  color: #374151;
+  margin-bottom: 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  background-color: rgba(255, 255, 255, 0.8);
+  outline: none;
+}
+
+.input-file:focus {
+  box-shadow: 0 0 0 2px #93c5fd;
+}
+
+.app-container {
+  max-width: 1100px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+
+@media (max-width: 640px) {
+  .toast-container {
+    width: 90vw !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    right: auto !important;
+    top: 5px !important;
+  }
+
+  .toast-item {
+    width: 100% !important;
+    border-radius: 14px !important;
+    margin: 0 auto !important;
+  }
+}
